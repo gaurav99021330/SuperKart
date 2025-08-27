@@ -1,0 +1,1 @@
+kart-eCommerce/src/main/resources/application.properties
